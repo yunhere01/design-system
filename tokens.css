@@ -1,0 +1,184 @@
+/*
+ * 디자인시스템 토큰 — 색상과 폰트는 여기 정의된 값만 쓴다.
+ * 색상 출처: KRDS 공식 토큰 (github.com/KRDS-uiux/krds-uiux, krds_tokens.css 2024-12-09 생성본, 기본 모드)
+ * 단, primary·secondary·danger·warning·success·information은 KRDS 각 단계의 밝기는 유지하고 색조만 바꿨다 (primary 마젠타 핑크, secondary 자주, danger 푸른 기 도는 빨강, warning 레몬빛 노랑, success 청록빛 초록, information 파랑). point는 삭제.
+ * 폰트: Pretendard
+ * 아이콘: Tabler Icons — <i class="ti ti-home"></i> 처럼 쓴다. 이름 목록: https://tabler.io/icons
+ * 페이지에서는 아래 "역할 토큰"(--color-text 등)을 우선 쓰고, 맞는 역할이 없을 때만 원색 단계(--primary-50 등)를 쓴다.
+ */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.52.0/dist/tabler-icons.min.css");
+
+:root {
+  /* ── 폰트 ── */
+  --font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  /* ── 아이콘 크기 ── */
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+
+  /* ── 원색 단계 (KRDS primitive) ── */
+  --primary-5: #fcedf3;
+  --primary-10: #f9dbe8;
+  --primary-20: #f3b9d3;
+  --primary-30: #e98eba;
+  --primary-40: #da529c;
+  --primary-50: #d01e8b;
+  --primary-60: #a7026d;
+  --primary-70: #76024c;
+  --primary-80: #510132;
+  --primary-90: #30041d;
+  --primary-95: #210413;
+
+  --secondary-5: #f7eff5;
+  --secondary-10: #ead9e6;
+  --secondary-20: #ddbed5;
+  --secondary-30: #d197c4;
+  --secondary-40: #c074b0;
+  --secondary-50: #a63d94;
+  --secondary-60: #8e207e;
+  --secondary-70: #67005b;
+  --secondary-80: #4e0344;
+  --secondary-90: #380431;
+  --secondary-95: #280522;
+
+  --gray-0: #ffffff;
+  --gray-5: #f4f5f6;
+  --gray-10: #e6e8ea;
+  --gray-20: #cdd1d5;
+  --gray-30: #b1b8be;
+  --gray-40: #8a949e;
+  --gray-50: #6d7882;
+  --gray-60: #58616a;
+  --gray-70: #464c53;
+  --gray-80: #33363d;
+  --gray-90: #1e2124;
+  --gray-95: #131416;
+  --gray-100: #000000;
+
+  --danger-5: #fdefee;
+  --danger-10: #fcdedd;
+  --danger-20: #f7adac;
+  --danger-30: #f48486;
+  --danger-40: #f05a64;
+  --danger-50: #de2d45;
+  --danger-60: #bd263a;
+  --danger-70: #8a202c;
+  --danger-80: #5c151c;
+  --danger-90: #390b0f;
+  --danger-95: #26080a;
+
+  --warning-5: #fcf4db;
+  --warning-10: #f8e3a3;
+  --warning-20: #f3cf5b;
+  --warning-30: #e8bc00;
+  --warning-40: #b18f02;
+  --warning-50: #8c7104;
+  --warning-60: #7a6205;
+  --warning-70: #564502;
+  --warning-80: #3b2e00;
+  --warning-90: #2a2001;
+  --warning-95: #211900;
+
+  --success-5: #e7f7f1;
+  --success-10: #d3efe5;
+  --success-20: #9adcc6;
+  --success-30: #5ecbac;
+  --success-40: #06a685;
+  --success-50: #05856a;
+  --success-60: #01725b;
+  --success-70: #025e4b;
+  --success-80: #014839;
+  --success-90: #042b21;
+  --success-95: #052019;
+
+  --information-5: #ebf2ff;
+  --information-10: #dbe8ff;
+  --information-20: #b0ccfe;
+  --information-30: #80acfe;
+  --information-40: #538eff;
+  --information-50: #306de4;
+  --information-60: #2a60c9;
+  --information-70: #224ea3;
+  --information-80: #15336e;
+  --information-90: #0d2148;
+  --information-95: #081733;
+
+
+  /* ── 역할 토큰 (KRDS 기본 모드 매핑) ── */
+  /* 글자 */
+  --color-text: var(--gray-90);
+  --color-text-bolder: var(--gray-95);
+  --color-text-subtle: var(--gray-70);
+  --color-text-disabled: var(--gray-40);
+  --color-text-primary: var(--primary-60);
+  --color-text-danger: var(--danger-60);
+  --color-text-warning: var(--warning-60);
+  --color-text-success: var(--success-60);
+  --color-text-information: var(--information-60);
+
+  /* 배경·면 */
+  --color-background: var(--gray-0);
+  --color-surface-subtler: var(--gray-5);
+  --color-surface-subtle: var(--gray-10);
+  --color-surface-primary-subtler: var(--primary-5);
+  --color-surface-disabled: var(--gray-20);
+  --color-surface-inverse: var(--gray-90);
+
+  /* 선 */
+  --color-border-light: var(--gray-20);
+  --color-border: var(--gray-30);
+  --color-border-primary: var(--primary-50);
+  --color-border-danger: var(--danger-50);
+
+  /* 링크 */
+  --color-link: var(--primary-50);
+  --color-link-hover: var(--primary-60);
+  --color-link-pressed: var(--primary-70);
+
+  /* 버튼 */
+  --color-button-primary: var(--primary-50);
+  --color-button-primary-hover: var(--primary-60);
+  --color-button-primary-pressed: var(--primary-70);
+  --color-button-secondary: var(--primary-5);
+  --color-button-secondary-border: var(--primary-50);
+
+  /* 아이콘 */
+  --color-icon: var(--gray-80);
+  --color-icon-primary: var(--primary-50);
+  --color-icon-disabled: var(--gray-40);
+
+  /* 상태 (아이콘 50 / 글자 60 / 배경 5 / 선 10 — KRDS 규칙) */
+  --color-danger: var(--danger-50);
+  --color-danger-surface: var(--danger-5);
+  --color-danger-border: var(--danger-10);
+  --color-warning: var(--warning-50);
+  --color-warning-surface: var(--warning-5);
+  --color-warning-border: var(--warning-10);
+  --color-success: var(--success-50);
+  --color-success-surface: var(--success-5);
+  --color-success-border: var(--success-10);
+  --color-information: var(--information-50);
+  --color-information-surface: var(--information-5);
+  --color-information-border: var(--information-10);
+
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+/* 아이콘 기본값: 중간 크기, 아이콘 색. 크기는 .ti-sm / .ti-lg 로 바꾼다. */
+.ti {
+  font-size: var(--icon-size-md);
+  color: var(--color-icon);
+  vertical-align: middle;
+}
+.ti-sm { font-size: var(--icon-size-sm); }
+.ti-lg { font-size: var(--icon-size-lg); }
